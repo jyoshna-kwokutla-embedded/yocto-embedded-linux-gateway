@@ -1,5 +1,7 @@
 # Embedded Linux Gateway Using Yocto Project
 
+[![tests](https://github.com/jyoshna-kwokutla-embedded/yocto-embedded-linux-gateway/actions/workflows/tests.yml/badge.svg)](https://github.com/jyoshna-kwokutla-embedded/yocto-embedded-linux-gateway/actions/workflows/tests.yml)
+
 Embedded Linux gateway that collects sensor telemetry, buffers it locally during network outages, and publishes it to the cloud over MQTT in order when connectivity returns. The target system is a custom Yocto image containing only the components the device needs.
 
 ## Hardware and Tools
