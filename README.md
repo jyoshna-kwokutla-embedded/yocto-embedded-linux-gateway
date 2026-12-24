@@ -53,3 +53,8 @@ python3 -m unittest test_gateway_service -v
 ## Status
 
 Started December 2026. Status: in development — PC simulation complete, Yocto image build for Raspberry Pi next, followed by live sensor integration, systemd supervision, and boot-time/image-size measurement.
+
+
+## Hardware Design
+
+Custom 2-layer Raspberry Pi carrier PCB designed in Altium Designer with 40-pin Pi header, USB-C 5V input with AMS1117-3.3 regulator, I2C, SPI and UART headers and status LED. Schematic, PCB layout, 3D board render (render, not a photograph) and BOM are in the `Hardware/` folder. Status: board designed and routed, fabrication and bring-up pending.
